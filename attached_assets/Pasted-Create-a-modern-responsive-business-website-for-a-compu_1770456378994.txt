@@ -1,0 +1,78 @@
+Create a modern, responsive business website for a computer shop named "Thakral Infoways".
+
+IMPORTANT:
+The website must be EASY TO EDIT. I should be able to:
+- Add / replace product photos easily
+- Change product names, prices, and descriptions
+- Add new products without touching complex code
+
+Business details:
+- Shop Name: Thakral Infoways
+- Business Type: Refurbished laptops and computer accessories store
+- Products:
+  - Refurbished laptops (Dell, HP, Lenovo, Apple)
+  - Accessories: keyboard, mouse, headphones, chargers, SSD, RAM, laptop bags
+- Target customers: students, office users, freelancers, small businesses
+- Location: India
+
+Website Structure:
+1. Pages:
+   - Home
+   - Laptops (Refurbished)
+   - Accessories
+   - About Us
+   - Contact Us
+
+2. Home Page:
+   - Hero section with:
+     Heading: "Affordable Refurbished Laptops & Accessories"
+     Subheading: "Quality Checked | Budget Friendly | Trusted Store"
+   - Buttons: "View Laptops" and "WhatsApp Us"
+
+3. Products Pages (Laptops & Accessories):
+   - Grid/card layout
+   - Each product card must have:
+     - Product image (from an `/images` folder so I can upload my own photos)
+     - Product name
+     - Short specs / description
+     - Price
+     - "Enquire on WhatsApp" button
+
+4. Image Handling (VERY IMPORTANT):
+   - Use a simple `/images` folder
+   - Product images should be linked like: images/laptop1.jpg
+   - Clearly comment in code where I can:
+     - Replace images
+     - Add new product cards
+
+5. Product Management:
+   - Products should be written in simple HTML or in a basic JavaScript array
+   - Adding a new product should require only copy-paste of one product block
+
+6. About Us Page:
+   - Short professional description of Thakral Infoways
+   - Mention refurbished quality check, affordability, and customer trust
+
+7. Contact Page:
+   - Contact form (Name, Phone, Message)
+   - Clickable WhatsApp button
+   - Placeholder for address and phone number
+   - Google Map embed placeholder
+
+8. Design:
+   - Modern tech-style UI
+   - Color theme: Blue + White or Dark Blue + Grey
+   - Mobile responsive
+   - Clean fonts
+   - Smooth hover effects
+
+9. Tech Stack:
+   - Plain HTML, CSS, and JavaScript
+   - No backend required
+   - Beginner-friendly structure
+   - Well-commented code
+
+10. Extra Features:
+   - Floating WhatsApp button
+   - SEO-friendly structure
+   - Fast loading
