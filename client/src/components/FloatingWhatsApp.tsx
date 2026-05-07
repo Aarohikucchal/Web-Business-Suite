@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export function FloatingWhatsApp() {
   const handleClick = () => {
-    window.open("https://wa.me/919876543210?text=Hi, I would like to enquire about your products.", "_blank");
+    window.open("https://wa.me/918950897636?text=Hi, I would like to enquire about your products.", "_blank");
   };
 
   return (

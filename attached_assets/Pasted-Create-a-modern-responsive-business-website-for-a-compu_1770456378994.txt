@@ -1,4 +1,4 @@
-Create a modern, responsive business website for a computer shop named "Thakral Infoways".
+Create a modern, responsive business website for a computer shop named "TechNova Laptops".
 
 IMPORTANT:
 The website must be EASY TO EDIT. I should be able to:
@@ -7,7 +7,7 @@ The website must be EASY TO EDIT. I should be able to:
 - Add new products without touching complex code
 
 Business details:
-- Shop Name: Thakral Infoways
+- Shop Name: TechNova Laptops
 - Business Type: Refurbished laptops and computer accessories store
 - Products:
   - Refurbished laptops (Dell, HP, Lenovo, Apple)

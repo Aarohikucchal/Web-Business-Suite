@@ -10,7 +10,7 @@ export default function About() {
       
       <div className="pt-32 pb-12 bg-secondary/30">
         <div className="container-width text-center">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">About Thakral Infoways</h1>
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">About TechNova Laptops</h1>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Bridging the gap between affordability and technology since 2010.
           </p>

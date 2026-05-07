@@ -94,7 +94,7 @@ export default function Home() {
                     <ShieldCheck className="w-6 h-6" />
                   </div>
                   <div>
-                    <p className="font-bold text-foreground">6 Month Warranty</p>
+                    <p className="font-bold text-foreground">3 Month Warranty</p>
                     <p className="text-xs text-muted-foreground">On all laptops & desktops</p>
                   </div>
                 </div>

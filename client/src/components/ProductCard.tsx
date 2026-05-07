@@ -12,7 +12,7 @@ export function ProductCard({ product }: ProductCardProps) {
   
   const handleWhatsApp = () => {
     const text = `Hi, I'm interested in the ${product.name} (Ref: ${product.id}). Is it available?`;
-    window.open(`https://wa.me/919876543210?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/918950897636?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (

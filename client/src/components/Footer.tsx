@@ -52,15 +52,15 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-slate-400">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>Shop No. 12, Tech Plaza,<br />Nehru Place, New Delhi - 110019</span>
+                <span>New Railway Road, Near Bhim Nagar Sector 6 ,<br />Gurugram, Haryana - 122001</span>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 89508 97636</span>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
-                <span>sales@thakralinfoways.com</span>
+                <span>amnthakral@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -70,13 +70,10 @@ export function Footer() {
             <h4 className="font-display font-bold text-lg mb-6">Business Hours</h4>
             <ul className="space-y-3">
               <li className="flex justify-between text-slate-400">
-                <span>Mon - Sat</span>
+                <span>Mon - Sun</span>
                 <span>10:00 AM - 8:00 PM</span>
               </li>
-              <li className="flex justify-between text-slate-400">
-                <span>Sunday</span>
-                <span className="text-primary">Closed</span>
-              </li>
+              
             </ul>
           </div>
         </div>

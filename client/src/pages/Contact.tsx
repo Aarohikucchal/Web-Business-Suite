@@ -57,7 +57,7 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Full Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="John Doe" className="h-12 rounded-xl bg-gray-50 border-gray-200" {...field} />
+                        <Input placeholder="Your Name" className="h-12 rounded-xl bg-gray-50 border-gray-200" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -71,7 +71,7 @@ export default function Contact() {
                     <FormItem>
                       <FormLabel>Phone Number</FormLabel>
                       <FormControl>
-                        <Input placeholder="+91 98765 43210" className="h-12 rounded-xl bg-gray-50 border-gray-200" {...field} />
+                        <Input placeholder="Your number" className="h-12 rounded-xl bg-gray-50 border-gray-200" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -116,8 +116,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Call Us</h3>
-                  <p className="text-sm text-muted-foreground">+91 98765 43210</p>
-                  <p className="text-sm text-muted-foreground">+91 11 2345 6789</p>
+                  <p className="text-sm text-muted-foreground">+91 89508 97636</p>
+          
                 </div>
               </div>
 
@@ -127,8 +127,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Email Us</h3>
-                  <p className="text-sm text-muted-foreground">sales@thakralinfoways.com</p>
-                  <p className="text-sm text-muted-foreground">support@thakralinfoways.com</p>
+                  <p className="text-sm text-muted-foreground">amnthakral@gmail.com</p>
+                 
                 </div>
               </div>
 
@@ -138,7 +138,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Visit Us</h3>
-                  <p className="text-sm text-muted-foreground">Shop No. 12, Tech Plaza,<br />Nehru Place, New Delhi - 110019</p>
+                  <p className="text-sm text-muted-foreground">New Railway Road, Near Bhim Nagar Sector 6 ,<br />Gurugram, Haryana - 122001</p>
                 </div>
               </div>
 
@@ -148,8 +148,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Opening Hours</h3>
-                  <p className="text-sm text-muted-foreground">Mon - Sat: 10:00 AM - 8:00 PM</p>
-                  <p className="text-sm text-muted-foreground">Sunday: Closed</p>
+                  <p className="text-sm text-muted-foreground">Mon - Sun: 10:00 AM - 8:00 PM</p>
+                  
                 </div>
               </div>
             </div>
@@ -158,7 +158,7 @@ export default function Contact() {
             <div className="h-[300px] bg-gray-100 rounded-3xl overflow-hidden border border-gray-200 relative group">
               {/* This iframe points to a generic location in Nehru Place, Delhi */}
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.688461528657!2d77.2505!3d28.5495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3c5b8b8b8b9%3A0x123456789abcdef!2sNehru%20Place!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.2434046922153!2d77.01742967408708!3d28.47221549134534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19203228b8df%3A0xc4fe3771723ccd78!2sTHAKRAL%20Infoways%20-THE%20LAPTOP%20STORE!5e0!3m2!1sen!2sin!4v1770563597771!5m2!1sen!2sin" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
